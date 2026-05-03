@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Pronouns-He%2FHim-blue" height="20" alt="Pronouns: He/Him"/>
 </p>
 
-Hi, I’m **Manimohan Thiriloganathan** – a recent graduate from **Electronics & Telecommunication Engineering** undergraduate at the University of Moratuwa, Sri Lanka.  
+Hi, I’m **Manimohan Thiriloganathan** – a recent graduate from **Electronics & Telecommunication Engineering** at the University of Moratuwa, Sri Lanka.  
 
 🎓 **Research Interests:**  
 - Analog & Digital **Integrated Circuit Design (ICD) (Analog, RF, Mixed-Signal)**  
