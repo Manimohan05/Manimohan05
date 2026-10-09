@@ -1,4 +1,4 @@
-## Welcome Techies to Mani's page!👋 | Engineering Circuits & Intelligence into Reality 🚀
+## Hi, I'm Manimohan Thiriloganathan 👋 | Engineering Circuits & Intelligence into Reality 🚀
 
 <p>
   <a href="mailto:manimohan517@gmail.com">
@@ -7,65 +7,107 @@
   <a href="https://www.linkedin.com/in/tmanimohan/">
     <img height="20" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <img src="https://img.shields.io/badge/build-running-green" height="20" alt="Build status: running"/>
+  <a href="https://ieeexplore.ieee.org/document/11647761">
+    <img height="20" src="https://img.shields.io/badge/IEEE%20Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Xplore"/>
+  </a>
+  <a href="https://arxiv.org/abs/2606.27772">
+    <img height="20" src="https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"/>
+  </a>
+  <a href="https://medium.com/@manimohan517">
+    <img height="20" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+  </a>
   <img src="https://img.shields.io/badge/Pronouns-He%2FHim-blue" height="20" alt="Pronouns: He/Him"/>
 </p>
 
-Hi, I’m **Manimohan Thiriloganathan** – a recent graduate from **Electronics & Telecommunication Engineering** at the University of Moratuwa, Sri Lanka.  
+**Electronics & Telecommunication Engineering graduate (First Class Honours, CGPA 3.742/4.0)** from the University of Moratuwa, Sri Lanka, and currently a **Junior Lecturer** in the Department of Electronic & Telecommunication Engineering there.
 
-🎓 **Research Interests:**  
-- Analog & Digital **Integrated Circuit Design (ICD) (Analog, RF, Mixed-Signal)**  
-- **VLSI** Systems & Design Methodologies  
-- **Machine Learning (ML) & AI for Hardware Systems**  
-
-⚡ I specialize in **PLL/VCO design, FPGA-based computing, and ML-driven system optimization**.  
-I am passionate about **collaborative research, open-source IC projects, and academic innovation**.  
+My research focuses on **analog, mixed-signal, and RF integrated circuit design**. I also work in **embedded AI and machine learning**, which draws me toward **AI-assisted IC design** as a longer-term research direction. I have completed **two silicon tapeouts** in IHP SG13G2 130 nm BiCMOS using fully open-source EDA flows, and I am looking for a **PhD opportunity** in these areas.
 
 ---
 
-### 🎯 Current Focus Areas
-- 🧠 **Analog/Mixed-Signal IC Design:** PLLs, VCOs, OTAs, Linear Power Supplies  
-- 📶 **VLSI & FPGA:** RTL design, FPGA acceleration (Zynq Ultrascale+, FINN, Vivado, Vitis)  
-- 🤖 **AI & ML:** YOLO-based object detection, surrogate modeling, biomedical AI  
-- 🔬 **EDA & Simulation Tools:** Cadence, LTspice, Ngspice, KLayout, Xschem  
+### 🎯 Research Interests
+- 🧠 **Analog / Mixed-Signal / RF IC Design:** PLLs, LC & ring VCOs, ΔΣ modulators, OTAs, on-chip inductors
+- 🛠️ **Open-Source Silicon:** Xschem, Ngspice, KLayout, OpenEMS, IHP SG13G2 (DRC, LVS, PEX, post-layout)
+- 🤖 **Embedded AI:** quantized neural networks on FPGA (Brevitas, Xilinx FINN), edge vision systems
+- 🔬 **AI for Hardware:** ML-assisted circuit design and surrogate modeling
 
 ---
 
-### 🤝 Collaboration Goals
-- Open to **academic research collaborations** in IC design & ML for hardware  
-- Seeking opportunities in **Analog/Mixed-Signal IC Design, VLSI, and AI-Hardware integration**  
+## 📄 Publications
+
+- **First Author** — *A 2.4 GHz LC-VCO Fractional-N Phase-Locked Loop Open-Source Design in 130-nm BiCMOS*, **SMACD 2026**, Dresden, Germany.
+  [IEEE Xplore](https://ieeexplore.ieee.org/document/11647761) · [Code](https://github.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL)
+- **Co-First Author (equal contribution)** — *An Embedded Real-Time License Plate Recognition System for Complex Traffic Scenes*, accepted at **IEEE ITSC 2026**, Naples, Italy.
+  [arXiv](https://arxiv.org/abs/2606.27772) · [SL-LPR Dataset](https://github.com/Manimohan05/SL-LPR_Website)
+
+---
+
+## 🔬 Featured Projects
+
+### Silicon Tapeouts
+| Project | Highlights | Repo |
+|---|---|---|
+| **2.4 GHz Fractional-N PLL with LC-VCO** (IHP SG13G2 130 nm, IEEE CASS UNIC 2026) | Type-II ΔΣ fractional-N PLL, Type-IV LC-VCO, custom 4 nH spiral inductor (Q ≈ 16.8), −100.8 dBc/Hz @ 1 MHz, 12.73 mW | [SG13G2_2.4GHz_LC_VCO_FPLL](https://github.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL) |
+| **PFD-CP Type-II ΔΣ Fractional-N PLL Clock Multiplier** (IHP OpenMPW, Jul 2025) | 11-stage current-starved ring VCO, ~50 MHz tunable, zero standby power, full DRC/LVS/PEX | [cmos-vco-ihp-sg13g2](https://github.com/Manimohan05/cmos-vco-ihp-sg13g2) · [Tapeout](https://github.com/avishkaherath/TO_July2025) |
+
+### Analog & Mixed-Signal Design
+- **Analog IC Designs (Cadence, 45 nm)** — three current-mirror OTA, fully differential CC-VCO, PFD-CP PLL → [Analog_IC_Design](https://github.com/Manimohan05/Analog_IC_Design)
+- **Analog Circuit Designs** — ring oscillator, VCO, Wien bridge oscillator, analog mixer, linear power supply → [Analog_Circuits_Design](https://github.com/Manimohan05/Analog_Circuits_Design)
+
+### Embedded AI & Systems
+- **Multi-Lane Speed Measurement & License Plate Recognition** — quantized LPR on Xilinx KV260 (Brevitas + FINN, 11.5 FPS) with 77 GHz mmWave radar speed estimation → [SL-LPR](https://github.com/Manimohan05/SL-LPR_Website)
+- **Densely Packed Product Detection** — YOLOv8 on SKU-110K → [Repo](https://github.com/Manimohan05/Project--Densely-packed-product-detection)
+
+### Other Academic Projects
+[ECG Heart Monitor](https://github.com/Manimohan05/ECG-Heart-Monitor-Lab-project) ·
+[Water Level Detector](https://github.com/Manimohan05/Water-Level-Detector) ·
+[Maze-Solving Robot](https://github.com/Manimohan05/Robot-Design-and-Competition) ·
+[Portable LED Flash](https://github.com/Manimohan05/LED-Flash) ·
+[Linear Power Supply](https://github.com/Manimohan05/Linear-Power-supply)
+
+---
+
+## 👨‍🏫 Research & Teaching
+- **Junior Lecturer**, ENTC, University of Moratuwa *(Oct 2025 – Present)* — Analog & Digital Electronics, IC Design labs
+- **Visiting Lecturer**, EEE, Curtin University Colombo *(Jul 2025 – Present)* — VLSI Design (Level 4)
+- **Temporary Instructor**, EEE, University of Jaffna *(Jul – Sep 2025)*
+- **Visiting Research Student**, SUTD Singapore *(Nov 2023 – May 2024)* — physics-enhanced deep neural networks for soft-robotics simulation
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 📐 Circuit Design & Simulation
+### 📐 Analog / RF IC Design
 <p>
-  <img src="https://img.shields.io/badge/Cadence-000000?style=for-the-badge&logo=Cadence&logoColor=red"/>
   <img src="https://img.shields.io/badge/Xschem-333333?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LTspice-DC322F?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Ngspice-333333?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/KLayout-0055FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Magic-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OpenEMS-2E7D32?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Cadence-000000?style=for-the-badge&logo=Cadence&logoColor=red"/>
+  <img src="https://img.shields.io/badge/LTspice-DC322F?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Altium-000000?style=for-the-badge&logo=altiumdesigner&logoColor=gold"/>
 </p>
 
-### ⚙️ FPGA, Digital & HDL
+### ⚙️ FPGA & Digital Design
 <p>
   <img src="https://img.shields.io/badge/Vivado-CC0000?style=for-the-badge&logo=xilinx&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vitis-800080?style=for-the-badge&logo=amd&logoColor=white"/>
   <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/ModelSim-0086C6?style=for-the-badge&logoColor=white" alt="ModelSim"/>
-  <img src="https://img.shields.io/badge/Verilog-00B8D4?style=for-the-badge&logo=verilog&logoColor=white" alt="Verilog"/>
+  <img src="https://img.shields.io/badge/SystemVerilog-00B8D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ModelSim-0086C6?style=for-the-badge"/>
 </p>
 
-### 🤖 Machine Learning
+### 🤖 Machine Learning & AI
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/HuggingFace-FFCC00?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Brevitas-555555?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Xilinx%20FINN-CC0000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
 </p>
 
 ### 💻 Programming
@@ -74,98 +116,46 @@ I am passionate about **collaborative research, open-source IC projects, and aca
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
   <img src="https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
 </p>
 
-
-### Frameworks & Library
-
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
- 
- ### Hosting/SaaS
- ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) 
- ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
- !
-
-### CI/CD VCS
- ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) 
- ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
- ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-
-
-### Designing Tools
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
-### Blogging Sites
-[![Medium](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://medium.com/@manimohan517)
-
-
- 
-### Experienced IDE
-
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-
-
- ### Others
- 
- ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) 
- ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) 
- ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) 
- ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) 
- ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) 
- ![Analogue](https://img.shields.io/badge/Analogue-1A1A1A?style=for-the-badge&logo=Analogue&logoColor=white) 
-
-<!-- ![github contribution grid snake animation](https://raw.githubusercontent.com/Manimohan05/output/github-contribution-grid-snake.svg) -->
-
-
-
-
-
-
+### 🔧 Tools & Others
+<p>
+  <img src="https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"/>
+  <img src="https://img.shields.io/badge/SolidWorks-D52B1E?style=for-the-badge&logo=dassaultsystemes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+</p>
 
 ---
 
-## 🔬 Featured Projects
-- **Fractional-N PLL with LC-VCO (SKY130)** → [Repo](https://github.com/Manimohan05/Analog_IC_Design.git)  
-- **PLL Clock Multiplier (IHP SG13G2)** → [Repo](https://github.com/SkillSurf/cmos-pll-ihp-sg13g2.git)  
-- **FPGA-based License Plate Recognition** → [Repo](https://github.com/avishkaherath/TO_July2025)  
-- **YOLOv8 – Densely Packed Product Detection** → [Repo](https://github.com/Manimohan05/Project--Densely-packed-product-detection.git)  
-- **ECG Heart Monitor** → [Repo](https://github.com/Manimohan05/ECG-Heart-Monitor-Lab-project.git)  
+## 📜 Selected Certificates
+- RF & Millimeter-Wave Circuit Design — Eindhoven University of Technology
+- SystemVerilog for ASIC/FPGA Design & Simulation — ENTC, University of Moratuwa
+- Deep Learning & Machine Learning Specializations — DeepLearning.AI / Stanford University
+- Generative AI Engineering with LLMs — IBM
 
 ---
 
-## 🏆 Achievements
-- Dean’s List (Sem 04, 06, 07, 08) 🎓  
-- Winner – Huawei ICT Competition 2022-23  
-- IEEE Xtreme 16.0 & 18.0 Finalist ⚡  
-- Varsity Battles Winner – Colombo Stock Exchange (2024)  
+## 🏆 Awards & Achievements
+- 🎓 Dean's List — Semesters 4, 6, 7 & 8, University of Moratuwa
+- 🏅 Mahapola Higher Education Merit Scholarship (2020)
+- 🥇 Winner — Huawei ICT Competition 2022–2023 (Sri Lanka)
+- ⚡ Finalist — IEEEXtreme 16.0 & 18.0, MoraXtreme 7.0 & 9.0
+- 🥇 Winner — Varsity Battles, Colombo Stock Exchange (2024)
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manimohan05&layout=compact&theme=blueberry&hide_border=false" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Manimohan05&show_icons=true&theme=radical" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manimohan05&layout=compact&theme=radical" height="165" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Manimohan05&theme=blueberry&no-frame=false&row=1&column=6" height="150" />
+  <img src="https://streak-stats.demolab.com?user=Manimohan05&theme=radical" alt="GitHub streak"/>
 </p>
-
-
-
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=Manimohan05&theme=radical&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
-
-[![Manimohan05's GitHub stats](https://github-readme-stats.vercel.app/api?username=Manimohan05&show_icons=true&theme=radical)](https://github.com/Manimohan05/github-readme-stats)
