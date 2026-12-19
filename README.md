@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/Pronouns-He%2FHim-blue" height="20" alt="Pronouns: He/Him"/>
 </p>
 
-**Electronics & Telecommunication Engineering graduate (First Class Honours, CGPA 3.742/4.0)** from the University of Moratuwa, Sri Lanka, and currently a **Junior Lecturer** in the Department of Electronic & Telecommunication Engineering there.
+**Electronics & Telecommunication Engineering graduate (First Class Honours)** from the University of Moratuwa, Sri Lanka, and currently a **Junior Lecturer** in the Department of Electronic & Telecommunication Engineering there.
 
 My research focuses on **analog, mixed-signal, and RF integrated circuit design**. I also work in **embedded AI and machine learning**, which draws me toward **AI-assisted IC design** as a longer-term research direction. I have designed **two PLLs submitted for fabrication** in IHP SG13G2 130 nm BiCMOS using fully open-source EDA flows, and I am looking for a **PhD opportunity** in these areas.
 
