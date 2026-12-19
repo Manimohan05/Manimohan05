@@ -1,6 +1,12 @@
 ## Hi, I'm Manimohan Thiriloganathan 👋 | Engineering Circuits & Intelligence into Reality 🚀
 
 <p>
+  <a href="https://manimohanthiriloganathan.com">
+    <img height="20" src="https://img.shields.io/badge/Website-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+  </a>
+  <a href="https://manimohanthiriloganathan.com/cv/Manimohan_Thiriloganathan_CV.pdf">
+    <img height="20" src="https://img.shields.io/badge/CV-555555?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"/>
+  </a>
   <a href="mailto:manimohan517@gmail.com">
     <img height="20" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
@@ -21,7 +27,7 @@
 
 **Electronics & Telecommunication Engineering graduate (First Class Honours, CGPA 3.742/4.0)** from the University of Moratuwa, Sri Lanka, and currently a **Junior Lecturer** in the Department of Electronic & Telecommunication Engineering there.
 
-My research focuses on **analog, mixed-signal, and RF integrated circuit design**. I also work in **embedded AI and machine learning**, which draws me toward **AI-assisted IC design** as a longer-term research direction. I have completed **two silicon tapeouts** in IHP SG13G2 130 nm BiCMOS using fully open-source EDA flows, and I am looking for a **PhD opportunity** in these areas.
+My research focuses on **analog, mixed-signal, and RF integrated circuit design**. I also work in **embedded AI and machine learning**, which draws me toward **AI-assisted IC design** as a longer-term research direction. I have designed **two PLLs submitted for fabrication** in IHP SG13G2 130 nm BiCMOS using fully open-source EDA flows, and I am looking for a **PhD opportunity** in these areas.
 
 ---
 
@@ -37,21 +43,27 @@ My research focuses on **analog, mixed-signal, and RF integrated circuit design*
 
 - **First Author** — *A 2.4 GHz LC-VCO Fractional-N Phase-Locked Loop Open-Source Design in 130-nm BiCMOS*, **SMACD 2026**, Dresden, Germany.
   [IEEE Xplore](https://ieeexplore.ieee.org/document/11647761) · [Code](https://github.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL)
-- **Co-First Author (equal contribution)** — *An Embedded Real-Time License Plate Recognition System for Complex Traffic Scenes*, accepted at **IEEE ITSC 2026**, Naples, Italy.
+- **Co-First Author (equal contribution)** — *An Embedded Real-Time License Plate Recognition System for Complex Traffic Scenes*, presented at **IEEE ITSC 2026**, Naples, Italy.
   [arXiv](https://arxiv.org/abs/2606.27772) · [SL-LPR Dataset](https://github.com/Manimohan05/SL-LPR_Website)
+- **Co-Author** — *Physics-Structured Deep Surrogates for Soft Grippers: Bridging Continuous Mechanics and Low-Data Learning*, under review at **Advanced Intelligent Systems** (Wiley). Research at SUTD, Singapore.
+  [Summary and video](https://manimohanthiriloganathan.com/publications/soft-gripper-surrogates)
 
 ---
 
 ## 🔬 Featured Projects
 
-### Silicon Tapeouts
+### Chip Designs Submitted for Fabrication
 | Project | Highlights | Repo |
 |---|---|---|
-| **2.4 GHz Fractional-N PLL with LC-VCO** (IHP SG13G2 130 nm, IEEE CASS UNIC 2026) | Type-II ΔΣ fractional-N PLL, Type-IV LC-VCO, custom 4 nH spiral inductor (Q ≈ 16.8), −100.8 dBc/Hz @ 1 MHz, 12.73 mW | [SG13G2_2.4GHz_LC_VCO_FPLL](https://github.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL) |
+| **2.4 GHz Fractional-N PLL with LC-VCO** (IHP SG13G2 130 nm, UNIC-CASS 2025) | Type-II ΔΣ fractional-N PLL, Type-IV LC-VCO, custom 4 nH spiral inductor (Q ≈ 16.8), −100.8 dBc/Hz @ 1 MHz, 12.73 mW | [SG13G2_2.4GHz_LC_VCO_FPLL](https://github.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL) |
 | **PFD-CP Type-II ΔΣ Fractional-N PLL Clock Multiplier** (IHP OpenMPW, Jul 2025) | 11-stage current-starved ring VCO, ~50 MHz tunable, zero standby power, full DRC/LVS/PEX | [cmos-vco-ihp-sg13g2](https://github.com/Manimohan05/cmos-vco-ihp-sg13g2) · [Tapeout](https://github.com/avishkaherath/TO_July2025) |
 
+### Ongoing Work
+- **Open-SERDES** — open-source NRZ/PAM4 serial transceiver in IHP SG13G2 SiGe BiCMOS: transmit and receive equalization, clock recovery, reusable HBT-based CML cells (Xschem, Ngspice, KLayout, Python)
+- **LDO Voltage Regulator with Bandgap Reference** — architecture study in Cadence Virtuoso; transistor-level design planned
+
 ### Analog & Mixed-Signal Design
-- **Analog IC Designs (Cadence, 45 nm)** — three current-mirror OTA, fully differential CC-VCO, PFD-CP PLL → [Analog_IC_Design](https://github.com/Manimohan05/Analog_IC_Design)
+- **Analog IC Designs (Cadence, 45 nm)** — three current-mirror OTA, 3 GHz fully differential LC-VCO, PFD-CP ΔΣ PLL → [Analog_IC_Design](https://github.com/Manimohan05/Analog_IC_Design)
 - **Analog Circuit Designs** — ring oscillator, VCO, Wien bridge oscillator, analog mixer, linear power supply → [Analog_Circuits_Design](https://github.com/Manimohan05/Analog_Circuits_Design)
 
 ### Embedded AI & Systems
@@ -60,7 +72,7 @@ My research focuses on **analog, mixed-signal, and RF integrated circuit design*
 
 ### Other Academic Projects
 [ECG Heart Monitor](https://github.com/Manimohan05/ECG-Heart-Monitor-Lab-project) ·
-[Water Level Detector](https://github.com/Manimohan05/Water-Level-Detector) ·
+[Water Level Detector](https://github.com/Manimohan05/Engineering-Design-project_Water-Level-Detector) ·
 [Maze-Solving Robot](https://github.com/Manimohan05/Robot-Design-and-Competition) ·
 [Portable LED Flash](https://github.com/Manimohan05/LED-Flash) ·
 [Linear Power Supply](https://github.com/Manimohan05/Linear-Power-supply)
@@ -69,9 +81,9 @@ My research focuses on **analog, mixed-signal, and RF integrated circuit design*
 
 ## 👨‍🏫 Research & Teaching
 - **Junior Lecturer**, ENTC, University of Moratuwa *(Oct 2025 – Present)* — Analog & Digital Electronics, IC Design labs
-- **Visiting Lecturer**, EEE, Curtin University Colombo *(Jul 2025 – Present)* — VLSI Design (Level 4)
+- **Visiting Lecturer**, EEE, Curtin University Colombo *(Jul 2026 – Nov 2026)* — VLSI Design (Level 4)
 - **Temporary Instructor**, EEE, University of Jaffna *(Jul – Sep 2025)*
-- **Visiting Research Student**, SUTD Singapore *(Nov 2023 – May 2024)* — physics-enhanced deep neural networks for soft-robotics simulation
+- **Visiting Research Student**, SUTD Singapore *(Nov 2023 – May 2024)* — physics-structured neural surrogate models (KDS, MCKDS) for soft-gripper deformation, supervised by Prof. Pablo Valdivia y Alvarado
 
 ---
 
